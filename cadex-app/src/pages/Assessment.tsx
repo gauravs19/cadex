@@ -8,8 +8,8 @@ import StrategyStep from '../components/strategy/StrategyStep'
 import ShaperStep from '../components/shaper/ShaperStep'
 import CheckerStep from '../components/checker/CheckerStep'
 import ProposalStep from '../components/proposal/ProposalStep'
-import { exportDealJson, parseDealJson, copyShareLinkToClipboard } from '../lib/dealIO'
-import { Share2, Check } from 'lucide-react'
+import { exportDealJson, parseDealJson, copyShareLinkToClipboard, openInCortex } from '../lib/dealIO'
+import { Share2, Check, Calculator } from 'lucide-react'
 import HelpModal from '../components/layout/HelpModal'
 
 const STEP_TITLES = [
@@ -98,6 +98,14 @@ export default function Assessment() {
             <div className="text-sm text-slate-500 mt-0.5">{STEP_SUBTITLES[step]}</div>
           </div>
           <div className="flex items-center gap-2 mt-1">
+            <button
+              onClick={() => openInCortex(activeDeal)}
+              title="Open this deal in CORTEX estimator"
+              className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-violet-600 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-violet-300 transition-colors"
+            >
+              <Calculator size={13} />
+              Estimate in CORTEX
+            </button>
             <button
               onClick={handleCopyLink}
               title="Copy shareable link to clipboard"

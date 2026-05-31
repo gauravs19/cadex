@@ -70,3 +70,12 @@ export async function copyShareLinkToClipboard(deal: Deal): Promise<void> {
   const url = encodeDealToUrl(deal)
   await navigator.clipboard.writeText(url)
 }
+
+// ── CORTEX integration ────────────────────────────────────────
+
+const CORTEX_BASE = 'https://gauravs19.github.io/cortex/'
+
+export function openInCortex(deal: Deal): void {
+  const compressed = LZString.compressToEncodedURIComponent(JSON.stringify(deal))
+  window.open(`${CORTEX_BASE}#/?cadex=${compressed}`, '_blank')
+}
