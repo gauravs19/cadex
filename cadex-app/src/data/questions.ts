@@ -170,6 +170,23 @@ export const QUESTIONS: Question[] = [
     quickScore: true,
   },
 
+  {
+    id: 'C4',
+    section: 'C',
+    sectionTitle: 'Commercial & Timeline',
+    axis: 'CR',
+    text: 'Are the deliverable acceptance criteria specific enough that both parties would unambiguously agree on whether each one has been met?',
+    scaleLabels: [
+      'No acceptance criteria — "client will review at the end"',
+      'High-level descriptions only — open to wide interpretation',
+      'Defined at feature level but not measurable',
+      'Measurable criteria per deliverable, agreed in draft',
+      'Binary, measurable, signed-off acceptance criteria with test evidence required',
+    ],
+    coachingTip:
+      'Vague acceptance criteria are the most common trigger for end-of-project disputes. "System meets requirements" and "client is satisfied" are not acceptance criteria — they are dispute mechanisms. Each deliverable should have a specific, testable condition that both parties can evaluate independently. If you cannot describe what passing looks like, you cannot know when the project is done.',
+  },
+
   // ══════════════════════════════════════════════════════════
   // SECTION E — Governance & Decision-Making  (→ GR)
   // ══════════════════════════════════════════════════════════
