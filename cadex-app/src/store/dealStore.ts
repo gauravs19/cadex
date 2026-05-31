@@ -29,7 +29,7 @@ import { computeCheckerResult } from '../lib/checkerEngine'
 
 // ── Constants ─────────────────────────────────────────────────
 
-const CADEX_VERSION = '0.5'
+const CADEX_VERSION = '0.7'
 const STORAGE_KEY = 'cadex-v1'
 
 // ── Default meta values ───────────────────────────────────────

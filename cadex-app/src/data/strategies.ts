@@ -20,6 +20,9 @@ export const STRATEGIES: Record<StrategyId, StrategyCard> = {
       'Propose a paid discovery phase as a standalone engagement (4–6 weeks, fixed price). Frame it as risk reduction for the client, not a delay tactic.',
       'Define discovery deliverables precisely: validated user story map, architecture decision record, integration inventory, effort estimate with confidence interval, and a go/no-go recommendation on the full build.',
       'Use the discovery phase to surface all the unknowns before they become scope disputes. Document assumptions, exclusions, and open questions explicitly.',
+      'Price discovery transparently: typical range is 3–8% of the estimated build cost. Position it as "the cheapest insurance policy available" — the cost of finding a scope gap in discovery is 10–20x cheaper than finding it in Sprint 5.',
+      'Structure discovery outputs as gates, not just documents: each output should have a defined acceptance test. The scope baseline is accepted by the client PO in writing before the build proposal is issued.',
+      'Protect the discovery IP explicitly in the contract: if the client uses the discovery output to re-tender the build with other vendors, your commercial position is protected.',
     ],
     contractNonNegotiables: [
       'Discovery phase is a separate, paid engagement — not part of the build contract. It has its own SOW, timeline, and acceptance criteria.',

@@ -8,6 +8,7 @@ export const CHECKLIST_SECTIONS: ChecklistSection[] = [
   { id: 'relationship',  title: 'Relationship Health' },
   { id: 'strategic',     title: 'Strategic Health' },
   { id: 'competitive',   title: 'Competitive Health' },
+  { id: 'handover',      title: 'Handover Readiness', internalOnly: true },
   { id: 'vendor',        title: 'Vendor Capability Health', internalOnly: true },
   { id: 'post-delivery', title: 'Post-Delivery Health' },
 ]
@@ -40,6 +41,9 @@ export const CHECKLIST_ITEMS: ChecklistItem[] = [
   { id: 'S1-3', sectionId: 'scope',
     text: 'MoSCoW split is reflected in the pricing tiers',
     guidance: 'Must-haves should be fixed-committed. Should-haves should be flex budget. Could-haves should be Phase 2. If everything is Must-have, nothing is prioritised.' },
+  { id: 'S1-3b', sectionId: 'scope', isHardBlocker: true,
+    text: 'Acceptance criteria are specific and measurable — not "client is satisfied" or "system meets requirements"',
+    guidance: 'Vague acceptance criteria are the #1 trigger for end-of-project disputes. "System meets requirements" is not a criterion — it\'s a dispute mechanism. Each deliverable must have a binary, testable condition both parties can evaluate independently. If it cannot be tested objectively, it will be disputed subjectively.' },
   { id: 'S1-4', sectionId: 'scope',
     text: 'Third-party dependencies are explicitly excluded or risk-flagged',
     guidance: 'Every third-party system, API, or team that you depend on but don\'t control is a risk. Name them, describe the dependency, and state what happens if they\'re late.' },
@@ -128,6 +132,23 @@ export const CHECKLIST_ITEMS: ChecklistItem[] = [
   { id: 'CP-4', sectionId: 'competitive',
     text: 'The competitive posture (price / quality / relationship / outcome) is explicitly chosen',
     guidance: 'You cannot compete on everything. A sole-source deal should compete on partnership and outcome language. A competitive RFP against a low-cost vendor needs a different posture.' },
+
+  // ── Handover Readiness (internal) ───────────────────────────
+  { id: 'HO-1', sectionId: 'handover', isHardBlocker: true, internalOnly: true,
+    text: 'Delivery lead has read the full SOW and confirmed they can deliver it',
+    guidance: 'The most common cause of presales-to-delivery failure: the delivery lead inherits a contract they didn\'t review. If delivery hasn\'t read and accepted the SOW before submission, the handover is broken before it starts. This is a hard blocker — not a formality.' },
+  { id: 'HO-2', sectionId: 'handover', isHardBlocker: true, internalOnly: true,
+    text: 'All verbal commitments made to the client during presales are documented — either in the SOW or explicitly discarded',
+    guidance: 'Verbal commitments not in the SOW are invisible risks. The delivery team will be held to things they were never told. Before submission, run a "commitment reconciliation" — list everything promised in calls and meetings, confirm what\'s in the SOW, and formally close out what isn\'t. "We never committed to that" is not a defence if it was said in a call.' },
+  { id: 'HO-3', sectionId: 'handover', internalOnly: true,
+    text: 'Change control process is agreed with the client before contract signature',
+    guidance: 'Change control agreed after project start is always weaker than change control agreed before. The client should know, before they sign, exactly what happens when scope changes: who raises it, how it\'s assessed, what the SLA is, and what the commercial mechanism is. Ambiguity here is margin erosion waiting to happen.' },
+  { id: 'HO-4', sectionId: 'handover', internalOnly: true,
+    text: 'Named Product Owner and key client contacts are confirmed in writing, with named alternates',
+    guidance: 'A verbal confirmation of the PO is not the same as a contractual one. The PO must be named in the SOW or a governance schedule. Get a named alternate too — key personnel changes are the most common mid-project governance failure. "She\'s leaving next month" is not a risk register item if it was foreseeable.' },
+  { id: 'HO-5', sectionId: 'handover', internalOnly: true,
+    text: 'A presales-to-delivery knowledge transfer has been scheduled (not just a document handover)',
+    guidance: 'A handover document is necessary but not sufficient. The presales lead should brief the delivery lead in person on: what the client actually cares about (vs. what\'s in the RFP), which stakeholders are difficult, what was promised informally, and where the scope is most likely to be disputed. Documents don\'t carry subtext — people do.' },
 
   // ── Vendor (internal) ────────────────────────────────────────
   { id: 'V1-1', sectionId: 'vendor', isHardBlocker: true, internalOnly: true,

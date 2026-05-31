@@ -169,7 +169,7 @@ export default function HelpModal({ onClose }: Props) {
 
         {/* Footer */}
         <div className="px-6 py-3 border-t border-slate-200 bg-slate-50 shrink-0 flex items-center justify-between">
-          <span className="text-xs text-slate-400">CADEX v0.6 · Free, browser-only · No data leaves your device</span>
+          <span className="text-xs text-slate-400">CADEX v0.7 · Free, browser-only · No data leaves your device</span>
           <button
             onClick={onClose}
             className="text-xs font-semibold bg-slate-900 text-white px-4 py-1.5 rounded-lg hover:opacity-80 transition-opacity"
