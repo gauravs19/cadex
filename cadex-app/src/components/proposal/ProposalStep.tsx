@@ -82,7 +82,7 @@ export default function ProposalStep() {
               className="w-full border border-slate-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-400"
               value={companyName}
               onChange={(e) => setCompanyName(e.target.value)}
-              placeholder="e.g. GlobalLogic"
+              placeholder="e.g. Acme Consulting"
             />
           </div>
           <button

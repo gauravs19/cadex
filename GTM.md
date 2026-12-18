@@ -78,7 +78,7 @@ Portfolio view across deals: green/amber/red distribution, where the team is spe
 | Size | 200–5,000 people (too small = no presales function; enterprise = has Vivun already) |
 | Deal type | Custom engagement bids — not product sales, not recurring SaaS renewals |
 | Deal size | $200K–$5M pursuits |
-| Geography | India-origin global SIs (GlobalLogic, Wipro, LTIMINDTREE, Mphasis, Coforge, Persistent, Hexaware), EMEA boutique IT consultancies |
+| Geography | India-origin global SIs (Wipro, LTIMINDTREE, Mphasis, Coforge, Persistent, Hexaware), EMEA boutique IT consultancies |
 | Verticals served | BFSI, manufacturing, retail |
 
 ### Tightest ICP — highest urgency adopters
@@ -99,7 +99,7 @@ Presales lead or bid manager at an India-origin global SI or EMEA IT consultancy
 ### Phase 1 — Internal validation (0–3 months)
 **Goal: prove it changes outcomes on real deals, get 3–5 case studies**
 
-- Deploy inside GlobalLogic's presales team on 2–3 active pursuits in parallel with existing qualification process
+- Deploy inside an enterprise presales team on 2–3 active pursuits in parallel with existing qualification process
 - Track: time to go/no-go decision, whether the score predicted the outcome, which risk axes flagged correctly
 - Target metric: "team using CADEX made go/no-go 40% faster, flagged scope risk that became the post-award issue"
 - Surface real usability gaps that automated tests won't catch
